@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f7ebd8;
+}
+
+.button {
+    font-family: "Fraunces", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings: "SOFT" 0, "WONK" 0;
+    font-size: 45px;
+    
+    display: inline-block;
+    border-radius: 30px;
+    background-color: #98626F;
+    border: none;
+    font-size: 30px;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 30px;
+    padding: 50px;
+    margin: 50px;
+    width: 100%;
+    cursor: pointer;
+
+    margin-left: 1%;
+}
+
+.button span {
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+.button span:after {
+  content: '\00bb';
+  position: absolute;
+  opacity: 0;
+  right: -10px;
+  transition: 0.5s;
+}
+
+.button:hover span {
+  padding-right: 50px;
+}
+
+.button:hover span:after {
+  opacity: 1;
+  right: 0;
+}
